@@ -1,0 +1,133 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        A00000000000000000000001 = {isa = PBXBuildFile; fileRef = A00000000000000000000003; };
+        A00000000000000000000002 = {isa = PBXBuildFile; fileRef = A00000000000000000000004; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        A00000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerApp.swift; sourceTree = "<group>"; };
+        A00000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessoryTracker.swift; sourceTree = "<group>"; };
+        A00000000000000000000005 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = UWBTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A00000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Tracker.xcconfig; sourceTree = "<group>"; };
+        A00000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+        A00000000000000000000006 = {
+            isa = PBXGroup;
+            children = (A00000000000000000000007, A00000000000000000000008, A00000000000000000000012);
+            sourceTree = "<group>";
+        };
+        A00000000000000000000007 = {
+            isa = PBXGroup;
+            children = (A00000000000000000000003, A00000000000000000000004, A00000000000000000000013);
+            path = UWBTracker;
+            sourceTree = "<group>";
+        };
+        A00000000000000000000008 = {
+            isa = PBXGroup;
+            children = (A00000000000000000000005);
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        A00000000000000000000009 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A00000000000000000000010;
+            buildPhases = (A0000000000000000000000A);
+            buildRules = ();
+            dependencies = ();
+            name = UWBTracker;
+            productName = UWBTracker;
+            productReference = A00000000000000000000005;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXSourcesBuildPhase section */
+        A0000000000000000000000A = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (A00000000000000000000001, A00000000000000000000002);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXProject section */
+        A0000000000000000000000B = {
+            isa = PBXProject;
+            attributes = {LastUpgradeCheck = 1600; };
+            buildConfigurationList = A00000000000000000000011;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            knownRegions = (en, Base);
+            mainGroup = A00000000000000000000006;
+            productRefGroup = A00000000000000000000008;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A00000000000000000000009);
+        };
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+        A0000000000000000000000C = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                SDKROOT = iphoneos;
+                SWIFT_VERSION = 5.0;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                DEBUG_INFORMATION_FORMAT = dwarf;
+            };
+            name = Debug;
+        };
+        A0000000000000000000000D = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                SDKROOT = iphoneos;
+                SWIFT_VERSION = 5.0;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+            };
+            name = Release;
+        };
+        A0000000000000000000000E = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReference = A00000000000000000000012;
+            buildSettings = {};
+            name = Debug;
+        };
+        A0000000000000000000000F = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReference = A00000000000000000000012;
+            buildSettings = {};
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        A00000000000000000000010 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A0000000000000000000000E, A0000000000000000000000F);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A00000000000000000000011 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A0000000000000000000000C, A0000000000000000000000D);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = A0000000000000000000000B;
+}
